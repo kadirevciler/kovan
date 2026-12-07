@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Kovan mimarisi: kişinin aracı oturumu yakalar ve kendi aboneliğiyle damıtır; kayıtlar kurum anahtarıyla kurumun hafıza geçidine gider; gömme ve arama kurum sunucusunda yerel modelle yapılır.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1b1f24"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1d2bd8"/></marker>
+    <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#b45309"/></marker>
+  </defs>
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1b1f24">
+    <text x="20" y="34" font-size="20" font-weight="700">Kovan: tek kurum hafızası, kişinin kendi aracıyla damıtma, yerel gömme</text>
+
+    <!-- Kişinin bilgisayarı -->
+    <rect x="20" y="56" width="560" height="684" rx="8" fill="#f6f7f9" stroke="#c9ced6"/>
+    <text x="36" y="80" font-weight="700" font-size="15">Kişinin bilgisayarı</text>
+
+    <g>
+      <rect x="40"  y="96" width="120" height="44" rx="5" fill="#fff" stroke="#1b1f24"/><text x="100" y="123" text-anchor="middle">Claude Code</text>
+      <rect x="172" y="96" width="120" height="44" rx="5" fill="#fff" stroke="#1b1f24"/><text x="232" y="123" text-anchor="middle">Codex</text>
+      <rect x="304" y="96" width="120" height="44" rx="5" fill="#fff" stroke="#1b1f24"/><text x="364" y="123" text-anchor="middle">Gemini CLI</text>
+      <rect x="436" y="96" width="124" height="44" rx="5" fill="#fff" stroke="#1b1f24"/><text x="498" y="123" text-anchor="middle">Antigravity</text>
+      <text x="300" y="158" text-anchor="middle" font-size="12" fill="#57606a">kişinin kendi kurumsal aboneliği (koltuk)</text>
+    </g>
+
+    <line x1="160" y1="168" x2="160" y2="208" stroke="#1b1f24" marker-end="url(#a)"/>
+    <text x="170" y="192" font-size="12">tur bitti (hook / notify)</text>
+
+    <rect x="40" y="210" width="250" height="84" rx="5" fill="#fff" stroke="#1b1f24" stroke-width="1.5"/>
+    <text x="54" y="234" font-weight="700">kovan yakala</text>
+    <text x="54" y="254">sorumluluk kapsamı (git remote)</text>
+    <text x="54" y="272">maskeleme (anahtar, parola, IBAN…)</text>
+    <text x="54" y="288" font-size="12" fill="#57606a">kapsam dışı ise hiçbir şey yazılmaz</text>
+
+    <line x1="290" y1="236" x2="348" y2="236" stroke="#1b1f24" marker-end="url(#a)"/>
+    <text x="296" y="228" font-size="12">tur metni</text>
+    <rect x="350" y="210" width="210" height="60" rx="5" fill="#fff" stroke="#1b1f24"/>
+    <text x="364" y="234" font-weight="700">Oturum defteri</text>
+    <text x="364" y="254" font-size="12">bitti mi / 30 dk boşta mı</text>
+
+    <line x1="455" y1="270" x2="455" y2="318" stroke="#1b1f24" marker-end="url(#a)"/>
+    <rect x="350" y="320" width="210" height="96" rx="5" fill="#eef0ff" stroke="#1d2bd8" stroke-width="1.5"/>
+    <text x="364" y="344" font-weight="700" fill="#1d2bd8">kovan isle: damıtma</text>
+    <text x="364" y="364">aynı araç, başsız modda</text>
+    <text x="364" y="382" font-size="12">claude -p · codex exec ·</text>
+    <text x="364" y="398" font-size="12">gemini -p · agy -p</text>
+    <path d="M560,350 H572 V118 H560" fill="none" stroke="#1d2bd8" stroke-dasharray="5 4" marker-end="url(#b)"/>
+    <text x="588" y="240" font-size="11" fill="#1d2bd8" text-anchor="middle" transform="rotate(-90 588 240)">istem → JSON madde</text>
+
+    <line x1="160" y1="294" x2="160" y2="458" stroke="#1b1f24" marker-end="url(#a)"/>
+    <text x="170" y="380" font-size="12">ham tur (Soru + Cevap)</text>
+    <path d="M455,416 V480 H282" fill="none" stroke="#1d2bd8" marker-end="url(#b)"/>
+    <text x="464" y="446" font-size="12" fill="#1d2bd8">damıtılmış madde</text>
+
+    <rect x="40" y="460" width="240" height="56" rx="5" fill="#fff" stroke="#1b1f24" stroke-width="1.5"/>
+    <text x="54" y="484" font-weight="700">Giden kutusu</text>
+    <text x="54" y="504" font-size="12">ağ yoksa bekler, sonra gönderir</text>
+
+    <rect x="40" y="560" width="240" height="70" rx="5" fill="#fff7ed" stroke="#b45309"/>
+    <text x="54" y="584" font-weight="700" fill="#b45309">Anahtar Zinciri</text>
+    <text x="54" y="604" font-size="12">tek kurum anahtarı (kb-…)</text>
+    <text x="54" y="620" font-size="12">ortam değişkeni okunmaz</text>
+
+    <rect x="300" y="560" width="260" height="160" rx="5" fill="#fff7ed" stroke="#b45309"/>
+    <text x="314" y="584" font-weight="700" fill="#b45309">Kurum dosyası (root, MDM)</text>
+    <text x="314" y="606" font-size="12">geçit adresi, kurum_id, depo_id</text>
+    <text x="314" y="624" font-size="12">kurum anahtarının SHA-256'sı</text>
+    <text x="314" y="642" font-size="12">üyeler ve sorumlulukları</text>
+    <text x="314" y="660" font-size="12">damıtma komutları</text>
+    <text x="314" y="684" font-size="12" fill="#57606a">kullanıcı yazabiliyorsa</text>
+    <text x="314" y="700" font-size="12" fill="#57606a">istemci çalışmaz</text>
+
+    <!-- Kurum sunucusu -->
+    <rect x="640" y="56" width="540" height="456" rx="8" fill="#f6f7f9" stroke="#c9ced6"/>
+    <text x="656" y="80" font-weight="700" font-size="15">Kurum sunucusu</text>
+
+    <path d="M280,488 H610 V236 H658" fill="none" stroke="#1b1f24" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="296" y="508" font-size="12">HTTPS + kurum anahtarı + kişi</text>
+
+    <rect x="660" y="100" width="500" height="150" rx="5" fill="#fff" stroke="#1b1f24" stroke-width="1.5"/>
+    <text x="676" y="126" font-weight="700">Hafıza geçidi (kovan sunucu)</text>
+    <text x="676" y="150">1. anahtar parmak izi listede mi (yoksa 401)</text>
+    <text x="676" y="170">2. kişi üye mi; yazdığı kapsam kendi sorumluluğu mu (yoksa 403)</text>
+    <text x="676" y="190">3. okuma: kendi kayıtları, kendi sorumluluğu ya da kendi birimi</text>
+    <text x="676" y="210">4. metni yeniden maskeler</text>
+    <text x="676" y="230">5. denetim günlüğü: kim, ne zaman, hangi kapsam (içerik yok)</text>
+
+    <line x1="800" y1="250" x2="800" y2="290" stroke="#1b1f24" marker-end="url(#a)"/>
+    <text x="810" y="274" font-size="12">infer=False</text>
+    <rect x="660" y="292" width="280" height="76" rx="5" fill="#fff" stroke="#1b1f24"/>
+    <text x="676" y="316" font-weight="700">mem0 açık kaynak</text>
+    <text x="676" y="336" font-size="12">user_id = kişi · agent_id = birim:sorumluluk</text>
+    <text x="676" y="354" font-size="12">run_id = birim</text>
+
+    <rect x="960" y="292" width="200" height="76" rx="5" fill="#eef0ff" stroke="#1d2bd8"/>
+    <text x="974" y="316" font-weight="700" fill="#1d2bd8">Yerel gömme modeli</text>
+    <text x="974" y="336" font-size="12">çok dilli (bge-m3 sınıfı)</text>
+    <text x="974" y="354" font-size="12">API anahtarı yok</text>
+    <line x1="940" y1="330" x2="958" y2="330" stroke="#1d2bd8" marker-start="url(#b)" marker-end="url(#b)"/>
+
+    <line x1="800" y1="368" x2="800" y2="398" stroke="#1b1f24" marker-end="url(#a)"/>
+    <rect x="660" y="400" width="280" height="56" rx="5" fill="#fff" stroke="#1b1f24"/>
+    <text x="676" y="424" font-weight="700">Vektör deposu</text>
+    <text x="676" y="444" font-size="12">pgvector veya Qdrant</text>
+    <rect x="960" y="400" width="200" height="56" rx="5" fill="#fff" stroke="#1b1f24"/>
+    <text x="974" y="424" font-weight="700">Denetim günlüğü</text>
+    <text x="974" y="444" font-size="12">JSONL, içerik tutmaz</text>
+
+    <path d="M660,110 H564" fill="none" stroke="#1b1f24" stroke-dasharray="3 3" marker-end="url(#a)"/>
+    <text x="612" y="102" font-size="11" text-anchor="middle">bağlam</text>
+
+    <!-- Anahtar dağıtımı -->
+    <rect x="640" y="540" width="540" height="200" rx="8" fill="#fffaf3" stroke="#e7c9a3"/>
+    <text x="656" y="564" font-weight="700" font-size="15" fill="#b45309">Anahtar dağıtımı (tek kanal)</text>
+    <rect x="660" y="580" width="230" height="70" rx="5" fill="#fff" stroke="#b45309"/>
+    <text x="674" y="604" font-weight="700">Belirlenen mail kutusu</text>
+    <text x="674" y="624" font-size="12">konu: [KOVAN] anahtar talebi id</text>
+    <rect x="930" y="580" width="230" height="70" rx="5" fill="#fff" stroke="#b45309"/>
+    <text x="944" y="604" font-weight="700">kovan dagitici (5 dk)</text>
+    <text x="944" y="624" font-size="12">üye mi, alan adı, günlük sınır</text>
+    <line x1="890" y1="615" x2="928" y2="615" stroke="#b45309" marker-end="url(#c)"/>
+    <text x="674" y="676" font-size="12">Teslim paketi talep kimliğine ve kişiye bağlıdır; dağıtıcı listede</text>
+    <text x="674" y="694" font-size="12">olmayan anahtarı göndermez. Kişisel hesap anahtarları hiçbir</text>
+    <text x="674" y="712" font-size="12">aşamada geçmez: parmak izi tutmaz, geçit kurum_id'si tutmaz.</text>
+    <path d="M660,615 H620 V542 H160 V558" fill="none" stroke="#b45309" marker-end="url(#c)"/>
+    <text x="300" y="536" font-size="12" fill="#b45309">teslim paketi (mail)</text>
+  </g>
+</svg>

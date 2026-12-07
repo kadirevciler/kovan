@@ -1,0 +1,43 @@
+{
+  "surum": 2,
+  "kurum": "Örnek A.Ş.",
+  "hafiza": {
+    "host": "https://kovan.ornek.com.tr",
+    "kurum_id": "ornek",
+    "depo_id": "ana",
+    "anahtar_sha256": [
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  "anahtar_dagitim": {
+    "adres": "kovan-anahtar@ornek.com.tr",
+    "konu_etiketi": "[KOVAN]",
+    "izinli_alan_adlari": ["ornek.com.tr"],
+    "graph": {"tenant_id": "", "client_id": ""}
+  },
+  "damitma": {
+    "acik": true,
+    "ham_tur": true,
+    "bosta_dakika": 30,
+    "azami_madde": 5,
+    "komutlar": {}
+  },
+  "uyeler": {
+    "mehmet@ornek.com.tr": {
+      "birim": "urun",
+      "yonetici": "mehmet@ornek.com.tr",
+      "sorumluluklar": [
+        {"id": "platform", "git": ["github.com/ornek/platform"]}
+      ]
+    },
+    "ayse@ornek.com.tr": {
+      "birim": "urun",
+      "yonetici": "mehmet@ornek.com.tr",
+      "sorumluluklar": [
+        {"id": "toplanti-asistani", "git": ["github.com/ornek/toplanti-asistani"]},
+        {"id": "model-sunucusu", "git": ["github.com/ornek/model-sunucusu"], "yollar": ["~/kod/model-sunucusu"]}
+      ]
+    }
+  },
+  "ek_maske_desenleri": []
+}
